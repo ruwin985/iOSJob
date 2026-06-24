@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.automation_state/
+.claude/
+.DS_Store
+*.pyc
+
+# local data artifacts
+/data/*.db
+/data/*.log
+/data/*.xlsx
+/data/.~*
+/data/cache/
